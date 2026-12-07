@@ -1,0 +1,26 @@
+{
+  "slug": "smart-fee-split-optimization-suite",
+  "name": "Smart Fee & Split Optimization Suite",
+  "platform": "mercadopago",
+  "niche": "Mercado Pago Developers & App Store • Fee Management",
+  "pitch_summary": "Reduce transaction costs by up to 15% through automated fee and split calculations, ensuring optimal cash flow management with real-time API integration.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "calculate_fee_structure",
+    "optimize_split_payments",
+    "generate_reconciliation_report"
+  ],
+  "sample_payload": {
+    "transaction_amount": 1000,
+    "payment_method": "PIX",
+    "liberation_rate": "D+0",
+    "chargeback_score": 0.2,
+    "subscription_status": true
+  },
+  "scopes": [
+    "read_payments",
+    "write_payments",
+    "read_account_info"
+  ],
+  "payment_url": "https://buy.stripe.com/bJecN70NH5u21lObAn9N40H"
+}
